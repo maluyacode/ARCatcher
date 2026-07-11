@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>AR CATCHER — Lenovo Legion × Esports World Cup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <video id="camera" autoplay playsinline muted></video>
+  <div id="neon-frame"></div>
+
+  <div id="start-overlay">
+    <img id="start-lockup" src="assets/legion_ewc_lockup.png" alt="Lenovo Legion / Esports World Cup">
+    <h1>AR CATCHER</h1>
+    <div id="coin-cluster">
+      <img src="assets/coin_x10.png" class="coin coin-top" alt="">
+      <img src="assets/coin_x2.png" class="coin coin-left" alt="">
+      <img src="assets/coin_x5.png" class="coin coin-right" alt="">
+      <img src="assets/coin_x1.png" class="coin coin-bottom" alt="">
+    </div>
+    <h2 id="how-to-play">How to Play</h2>
+    <p class="tagline">Catch the falling coins with&nbsp;your&nbsp;face!</p>
+    <button id="start-button">Start Game</button>
+    <button id="mouse-button" class="secondary">Play with Mouse (no camera)</button>
+    <p id="status"></p>
+    <p class="hint">SPACE / R &mdash; restart &nbsp;&bull;&nbsp; F &mdash; fullscreen</p>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
